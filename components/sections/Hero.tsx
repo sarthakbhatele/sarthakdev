@@ -242,7 +242,7 @@ function ChessHero() {
             transition={{ delay: 2.1, duration: 0.6 }}
           >
             <a
-              href="https://drive.google.com/file/d/1BODjuPnG-h-g6KR5SvLIB9M4szumz8et/view?usp=sharing"
+              href="https://drive.google.com/file/d/1jqEZF_oeP7n16HWxULTahYHg-VUdc39e/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               style={{
@@ -566,7 +566,7 @@ function PacmanHero() {
             transition={{ delay: 1.5, duration: 0.6 }}
           >
             <a
-              href="https://drive.google.com/file/d/1BODjuPnG-h-g6KR5SvLIB9M4szumz8et/view?usp=sharing"
+              href="https://drive.google.com/file/d/1jqEZF_oeP7n16HWxULTahYHg-VUdc39e/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               style={{
